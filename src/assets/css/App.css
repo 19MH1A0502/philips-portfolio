@@ -1,0 +1,211 @@
+.app {
+  background: linear-gradient(to bottom, #F8B54B, skyblue);
+  min-height: 100vh;     /* ensures it covers full height */
+  max-width: 100vw; 
+  background-size: cover;
+  font-family: cursive;
+}
+
+
+.nav-item{
+  width: 50%;  
+  padding: 2px;
+  border-radius: 15px;
+  transform: translatey(-500px);
+  transition: all 0.5s ease-in-out;
+  background-color: black;
+  animation: verticaldrop 0.9s ease forwards;
+}
+
+
+
+.nav-item .nav-link{
+  color:#F8B54B;
+  border-radius: 10px;
+}
+
+
+
+.nav-item:hover{
+    transform: scale(1.1);
+    width: 75%;
+    text-align: center;
+}
+
+.navbar-nav{
+  display: flex;
+  flex-direction: column !important;
+  gap: 10px;
+}
+
+
+
+
+
+
+
+
+
+.prof-pic {
+  border-radius: 10%;
+  opacity: 0;
+  transform: translateX(-200px); 
+  animation: slideIn 0.9s ease forwards;
+}
+
+.profile{
+  opacity: 0;
+  transform: translateX(500px); 
+  animation: slideIn 0.9s ease forwards;
+}
+
+@keyframes slideIn {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes verticaldrop {
+  to {
+    opacity: 1;
+    transform: translatey(0);
+  }
+}
+
+
+.dark{
+    background: linear-gradient(to bottom, #000000, #434343);
+    transition: all 0.5s ease-in-out;
+    color: white;
+}
+
+
+.dark .nav-item{
+  background-color: #ece9e9;
+}
+
+.dark .nav-item .nav-link{
+  color: black;
+}
+
+.theme-button{
+  padding: 10px;
+  border-radius: 10px;
+  color: white;
+  background: linear-gradient(to bottom, #000000, #434343);
+  transition: all 0.5s ease-in-out;
+}
+
+.theme-button:hover{
+  transform: scale(1.1);
+  
+}
+
+.opp-theme{
+  background: linear-gradient(to bottom, #F8B54B, skyblue);
+  color: rgb(41, 32, 32);
+}
+
+.opp-theme:hover{
+  transform: scale(1.1);
+}
+
+.fixed-nav {
+  position: fixed;
+  left: 20px; 
+  width: 250px;       
+  height: 100vh; 
+  z-index: 1000;       
+}
+
+  .content-area {
+     margin-left: 200px;
+  }
+
+
+@media screen and (max-width: 990px) {
+    .navbar-nav {
+        width: 100%;
+    }
+
+    .fixed-nav {
+    position: static;  /* remove fixed, let it stack */
+    top: auto;
+    left: auto;
+    width: 100%;
+  }
+
+  .content-area {
+    margin-left: 0; /* don’t push content on small screens */
+    width: 100%;
+  }
+
+  .navbar-app {
+    flex-direction: row !important; /* navbar items in a row */
+    justify-content: space-around;
+    height: auto;
+  }
+
+  .fixed-nav {
+    top: 0rem;
+  }
+}
+
+.proj-div{
+  border-radius: 5%;
+  transition: all 0.5s ease-in-out;
+}
+
+.proj-div:hover{
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5); 
+}
+
+#capstone{
+  background: linear-gradient(to bottom, #ffffff, #0d18a8);
+}
+
+#ems{
+  background: linear-gradient(to bottom, #ffffff, #212529);
+}
+#wordpress{
+  background: linear-gradient(to bottom, #ffffff, #000000);
+}
+
+#figma{
+  background: linear-gradient(to bottom, #ffd900, #121b41);
+}
+
+#drive{
+  background: linear-gradient(to bottom, #ffffff, #515251);
+}
+
+#curry{
+  background: linear-gradient(to bottom, #ffffff, #ffd900);
+}
+
+#php{
+  background: linear-gradient(to bottom, #ffffff, #000000);
+}
+#responsive{
+  background: linear-gradient(to bottom, #C47821, #121b41);
+}
+
+#seo{
+  background: linear-gradient(to bottom, #ffffff, #00b7ff);
+}
+
+#netmvc{
+  background: linear-gradient(to bottom, #ffffff, #00b7ff);
+}
+
+
+
+
+
+
+
+
+
+
